@@ -37,6 +37,7 @@ body {
   padding-right: 4rem;
   align-content: start;
   align-items: stretch;
+  max-width: 75rem;
 }
 
 .pfp {
